@@ -16,8 +16,8 @@ export default function Home() {
   console.log("isloading", isLoading);
 
   return (
-    <div className="h-screen">
-      <div className="container mx-auto h-screen py-10">
+    <div className="h-[cals(100vh-3.5rem)]">
+      <div className="container mx-auto h-full py-10">
         <div className="flex flex-col gap-6">
           <h1 className="text-green-400 font-semibold text-center uppercase text-2xl">
             Rawat Inap App

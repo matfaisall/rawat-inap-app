@@ -1,5 +1,5 @@
 export type Patient = {
-  id: number;
+  id?: number;
   nama: string;
   nik: string;
   diagnosa_masuk: string;
